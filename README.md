@@ -2,13 +2,16 @@
 
 <img align="right" src="./profile/stats.svg"/>
 
-A student, full stack developer from Taiwan
+Full stack developer from Taiwan
 
 * My site：[andyjjrt.cc](https://andyjjrt.cc)
 * Free chance: [Click me!](https://free-getcha.andyjjrt.cc)
 
 Current active projects
 
-* [rosetta](https://github.com/andyjjrt/rosetta)
+* [lumewarp](https://github.com/lumewarp/lumewarp): Next Generation LLM Gateway
+* [weftline](https://github.com/lumewarp/lumewarp): The kernel of an agent harness, in Rust
+* [rosetta](https://github.com/andyjjrt/rosetta): My personal agent, enrich discord, powered by weftline
+
 
 Leave a star⭐ if u like my repos~~
